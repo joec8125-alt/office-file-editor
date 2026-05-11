@@ -25,7 +25,7 @@ This tool makes all three painless and safe.
 ## Install
 
 ```bash
-git clone https://github.com/joe-cameron/office-file-editor.git
+git clone https://github.com/joec8125-alt/office-file-editor.git
 cd office-file-editor
 pip install python-docx openpyxl python-pptx
 ```
